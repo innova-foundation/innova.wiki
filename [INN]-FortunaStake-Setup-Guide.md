@@ -135,3 +135,7 @@ In the My Innova Fortuna Stakes tab in your QT collateral wallet, the QT will sh
 masternode status still works for specific reasons, but use fortunastake status for easy to read information
 
 ```fortunastake status```
+
+
+
+Credits to BuzzkillB for original Guide I used as a base

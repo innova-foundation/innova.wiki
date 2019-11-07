@@ -138,4 +138,4 @@ masternode status still works for specific reasons, but use fortunastake status 
 
 
 
-Credits to BuzzkillB for original Guide I used as a base
+--------------Credits to BuzzkillB for original Guide I used as a base--------------

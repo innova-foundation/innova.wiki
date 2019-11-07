@@ -128,7 +128,7 @@ Go back to your QT, go to debug console and type.
 
 ```fortunastake start-alias FS01```
 
-In the My Innova Fortuna Stakes tab in your QT collateral wallet, the QT will show Registered once you start your FortunaStake and then Verified, then Online, then Active. Wait 1 complete round for rewards. 1 round is roughly how many ForTunaStakes are up, and that's how many blocks a round will last.
+In the My Innova Fortuna Stakes tab in your QT collateral wallet, the QT will show Registered once you start your FortunaStake and then Verified, then Online, then Active. Wait 1 complete round for rewards. 1 round is roughly how many FortunaStakes are up, and that's how many blocks a round will last.
 
 **Status Check**
 

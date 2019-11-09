@@ -78,9 +78,9 @@ Install **Firewall**
 
 ```ufw limit ssh/tcp```
 
-```ufw allow 33369/tcp```
+```ufw allow 14531/tcp```
 
-```ufw allow 9999/tcp```
+```ufw allow 14539/tcp```
 
 ```ufw logging on```
 

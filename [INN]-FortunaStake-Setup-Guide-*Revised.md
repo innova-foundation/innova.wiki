@@ -19,7 +19,7 @@ Update Linux
 
 ```sudo apt-get update && apt-get updgrade -y```
 
-Install Depdendencies
+Install Dependencies
 
 ```sudo apt-get install build-essential && sudo apt-get install libssl-dev && sudo apt-get install libdb++-dev && sudo apt-get install libboost-all-dev && sudo apt-get install libminiupnpc-dev && sudo apt-get install libqrencode-dev```
 

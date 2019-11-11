@@ -1,3 +1,7 @@
-Welcome to the innova-foundation wiki!
+## Welcome to the Innova Foundation Github Wiki!
 
-More Information will be posted soon ! :)
+
+* Official Website: https://innova.io
+* Official Discord: https://discord.gg/QeVx8cU
+
+***

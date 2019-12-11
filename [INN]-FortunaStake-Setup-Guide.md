@@ -2,7 +2,7 @@
 
 ### Self-Send
 
-This self-send requires 101 confirms before being able to start. Send exactly 25000 INN to an address and give that address a label Example - FS01.
+This self-send requires 500 confirms before being able to start. Send exactly 25000 INN to an address and give that address a label Example - FS01.
 
 Script for VPS Portion Located Here
 This will pull master branch and compile the latest wallet. And add a cronjob to restart wallet every hour to make sure things stay in sync.

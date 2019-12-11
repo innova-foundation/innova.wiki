@@ -9,7 +9,7 @@ Click on Receive Coins tab in top toolbar and select the button in the bottom le
 Right Click new address entry in the Address List (Will pop up after you click ok) and click _Copy Address_. From there head to the Send Coins tab in the top toolbar and paste in the _Pay To_ section (The Label should auto-fill with the label name you entered when creating the address). In the _Amount_ section type 25000 then click the _Send_ button in the bottom right corner. Confirm Send & Confirm Transaction Fee.
 
 **Step 3**
-Wait 101 Confirmations (During the wait you can configure the VPS server)
+Wait 500 Confirmations (During the wait you can configure the VPS server)
 
 ### VPS Configuration
 

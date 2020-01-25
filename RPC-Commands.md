@@ -1,6 +1,6 @@
 # Innova JSON RPC Command List
 
-You can interface with Denarius via JSON RPC, you must utilize the -enableaccounts (Accounting API) flag to access some commands. This is a full list of all JSON RPC Commands as of wallet v2.5.0.0.
+You can interface with Innova via JSON RPC, you must utilize the -enableaccounts (Accounting API) flag to access some commands. This is a full list of all JSON RPC Commands as of wallet v2.5.0.0.
 
 RPC Port: 14531 Regular P2P Port: 14530
 

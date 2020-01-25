@@ -55,7 +55,7 @@ Install **Firewall**
 
 ```ufw allow 14531/tcp```
 
-```ufw allow 14539/tcp```
+```ufw allow 14530/tcp```
 
 ```ufw logging on```
 

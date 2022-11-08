@@ -137,7 +137,7 @@ Restart Qt Wallet
 ### Starting Collateral Node
 
 **Step 1**
-Open _Debug Console_ and type ```collateralnode start-alias FS1``` 
+Open _Debug Console_ and type ```collateralnode start-alias CN1``` 
 
 (Alternatively you can just press the _Start_ or _Start All_ button in the Collateral Nodes -> My Innova Collateral Nodes)
 

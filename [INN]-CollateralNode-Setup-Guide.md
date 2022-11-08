@@ -148,4 +148,4 @@ To get information on Collateral Node from vps type ```./innovad collateralnode 
 
 ```./innovad masternode status``` also still works
 
-**In the My Innova Collateral Nodes tab in your QT wallet used for the self-send, the QT will show Registered once you start your COllateralNode and then Verified, Online, and finally Active. Wait 1 complete round for rewards. 1 round is roughly how many CollateralNodes are up, and that's how many blocks a round will last.**
+**In the My Innova Collateral Nodes tab in your QT wallet used for the self-send, the QT will show Registered once you start your CollateralNode and then Verified, Online, and finally Active. Wait 1 complete round for rewards. 1 round is roughly how many CollateralNodes are up, and that's how many blocks a round will last.**
